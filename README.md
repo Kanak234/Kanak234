@@ -17,12 +17,36 @@
 ### About me
 
 - AI & Cybersecurity Engineer and Python developer — I build software end to end and ship it to real users.
-- BCA (Cyber Security), AISECT University, Hazaribagh — graduating 2027.
+- BCA, AISECT University, Hazaribagh — graduating 2027.
 - **AWS Certified — Data Analytics (Specialty).**
 - Publisher on the **Microsoft Store**, **Snap Store**, **VS Code Marketplace** and **Open VSX**.
 - Co-founder of RKSync Learn; creator of *Cooding with Kanak* on YouTube.
 - Astrophysics enthusiast — long-term goal is the space / aerospace sector.
 - I care most about tools that work **offline** and on **low-end hardware**, for students and people the usual software leaves out.
+
+---
+
+### 🎨 KalaSuite: ten creative apps, one download
+
+Ten offline apps in Rust, with an AI assistant that runs on your own computer. Free, no account, no store needed.
+
+<p align="center">
+  <a href="https://github.com/Kanak234/KalaSuite/releases/latest/download/KalaSuite-Windows-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge" alt="Download for Windows"></a>
+  <a href="https://github.com/Kanak234/KalaSuite/releases/latest/download/KalaSuite-macOS.dmg"><img src="https://img.shields.io/badge/Download-macOS-1d1d1f?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+  <a href="https://github.com/Kanak234/KalaSuite/releases/latest/download/KalaSuite-Linux.deb"><img src="https://img.shields.io/badge/Download-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux"></a>
+</p>
+
+<table>
+<tr><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/prakash/packaging/store300.png" width="64" alt=""><br><b>Prakash Photo</b><br><sub>photo editor</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/rekha/packaging/store300.png" width="64" alt=""><br><b>Rekha Vector</b><br><sub>vector drawing</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/prastuti/packaging/store300.png" width="64" alt=""><br><b>Prastuti Slides</b><br><sub>slides</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/lekh/packaging/store300.png" width="64" alt=""><br><b>Lekh Writer</b><br><sub>Markdown writing</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/naad/packaging/store300.png" width="64" alt=""><br><b>Naad Beats</b><br><sub>loops with Indian sounds</sub></td></tr>
+<tr><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/chitra/packaging/store300.png" width="64" alt=""><br><b>Chitra Canvas</b><br><sub>painting with layers</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/chala/packaging/store300.png" width="64" alt=""><br><b>Chala Flipbook</b><br><sub>animation</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/roop/packaging/store300.png" width="64" alt=""><br><b>Roop Layout</b><br><sub>posters and notices</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/sthapati/packaging/store300.png" width="64" alt=""><br><b>Sthapati CAD</b><br><sub>2D plans</sub></td><td align="center" width="20%"><img src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/apps/patra/packaging/store300.png" width="64" alt=""><br><b>Patra PDF</b><br><sub>PDF pages</sub></td></tr>
+</table>
+
+<p align="center"><a href="https://www.kanakprabhakar.online/kalasuite">Screenshots and install steps</a> · <a href="https://github.com/Kanak234/KalaSuite">Source</a></p>
+
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/docs/images/prakash.png" alt="Prakash Photo">
+  <img width="49%" src="https://raw.githubusercontent.com/Kanak234/KalaSuite/main/docs/images/naad.png" alt="Naad Beats">
+</p>
 
 ---
 
@@ -32,8 +56,8 @@
 |---|---|---|
 | **ShilpLoka** | Indian-history voxel sandbox game — build with blocks or code, story modes, a whole mythological world | [Microsoft Store](https://apps.microsoft.com/detail/9ngs7wrthk98) · [Snap Store](https://snapcraft.io/shilploka) · [itch.io](https://kanak234.itch.io/shilploka) |
 | **MEDHĀ IDE** | Native offline IDE (Python/PySide6) with real compilers, debugger and DSA visualiser | [Microsoft Store](https://apps.microsoft.com/detail/9ndcdm1mmh5t) · [Source](https://github.com/Kanak234/medha-ide) |
-| **Likhit** | Turns handwritten pages into editable Word documents — works offline | [Microsoft Store](https://apps.microsoft.com/detail/9ndshk78cc6n) · [Source](https://github.com/Kanak234/likhit) |
-| **DRISHYA** | Lightweight desktop video editor | [Microsoft Store](https://apps.microsoft.com/detail/9pf9qxmlm5tl) |
+| **Likhit** | Turns handwritten pages into editable Word documents — works offline | [Microsoft Store](https://apps.microsoft.com/detail/9ndshk78cc6n) · [Snap Store](https://snapcraft.io/likhit) · [Source](https://github.com/Kanak234/likhit) |
+| **DRISHYA** | Lightweight desktop video editor | [Microsoft Store](https://apps.microsoft.com/detail/9pf9qxmlm5tl) · [Snap Store](https://snapcraft.io/drishya) |
 | **SANKET ISL Translator** | Offline, two-way Indian Sign Language ↔ speech translator for Deaf and mute people | [Microsoft Store](https://apps.microsoft.com/detail/9nh6ttqjqtgj) · [Source](https://github.com/Kanak234/SANKET) |
 
 ### 🧩 Editor extensions
@@ -92,7 +116,7 @@ Plus the **KP suite** for CS students: Kriyasala (code execution lab), Vyapaka (
 
 ### Tech I work with
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![ONNX](https://img.shields.io/badge/-ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![Qt](https://img.shields.io/badge/-PySide6%20%2F%20Qt-41CD52?style=flat-square&logo=qt&logoColor=white) ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
