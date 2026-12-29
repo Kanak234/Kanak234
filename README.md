@@ -1,7 +1,7 @@
 <a href="https://www.kanakprabhakar.online"><img src="assets/banner.svg" width="100%" alt="Kanak Prabhakar. I build small tools that go deep."></a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=E33D6F&center=true&vCenter=true&width=620&lines=AI+%26+Cybersecurity+Engineer;Python+Developer+%7C+ML+Builder;15+apps+and+6+games+on+the+stores;Building+tools+for+the+next+billion+learners" alt="AI and Cybersecurity Engineer, Python Developer, ML Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=E33D6F&center=true&vCenter=true&width=620&lines=Python+Developer;I+build+with+AI;Former+Cybersecurity+Intern;Tools+that+work+without+internet" alt="Python developer. I build with AI. Former cybersecurity intern. Tools that work without internet." />
 </p>
 
 <p align="center">
@@ -15,13 +15,17 @@
 
 ### About me
 
-- AI & Cybersecurity Engineer and Python developer — I build software end to end and ship it to real users.
-- BCA, AISECT University, Hazaribagh — graduating 2027.
-- **AWS Certified — Data Analytics (Specialty).**
-- Publisher on the **Microsoft Store**, **Snap Store**, **VS Code Marketplace** and **Open VSX**.
-- Co-founder of RKSync Learn; creator of *Cooding with Kanak* on YouTube.
-- Astrophysics enthusiast — long-term goal is the space / aerospace sector.
-- I care most about tools that work **offline** and on **low-end hardware**, for students and people the usual software leaves out.
+I'm a BCA student in Hazaribagh, India, and I build software from the first idea to the store page. I care most about tools that work **offline** and on **low-end hardware**, for students and people the usual software leaves out.
+
+<img src="assets/stats.svg" width="100%" alt="15 store apps, 6 games, 9 VS Code extensions, 50 open projects">
+
+- 💻 Python developer, building with AI and machine learning
+- 🛡️ Worked as a **cybersecurity intern**
+- ☁️ **AWS Certified Data Analytics – Specialty**
+- 📦 On the **Microsoft Store**, **Snap Store**, **VS Code Marketplace** and **Open VSX**
+- 🎓 BCA at AISECT University, graduating 2027
+- 🎬 Teaching on YouTube as *Cooding with Kanak*, and co-founder of RKSync Learn
+- 🔭 Astrophysics enthusiast, aiming for the space sector
 
 <img src="assets/divider.svg" width="100%" alt="">
 
